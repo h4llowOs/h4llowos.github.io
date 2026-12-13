@@ -3,20 +3,20 @@
     "name": "Bloodbath",
     "author": "Riot",
     "creators": [],
-    "verifier": "H4llow",
+    "verifier": "Goober",
     "verification": "https://www.youtube.com/watch?v=0YrFVvqqP6k",
     "showcase": "https://www.youtube.com/watch?v=Xzb7apPvDos",
-    "percentToQualify": 52,
+    "percentToQualify": 99,
     "password": "Free to Copy",
-    "thumbnail": "https://i.imgur.com/WlOruT9.jpeg",
+    "thumbnail": "https://media.tenor.com/Nsmvs2cr7XwAAAAM/redditor-chess.gif",
     "tags": ["Long", "Chokepoints", "Timings", "Nerve Control", "Ship"],
     "records": [  
         {
-            "user": "Goober",
-            "percent": 58,
+            "user": "h4llow",
+            "percent": 42,
             "hz": 240,
             "mobile": false,
-            "link": "https://www.youtube.com/watch?v=Xzb7apPvDos"
+            "link": "https://www.youtube.com/watch?v=_TOcf7orAOk"
         }
     ]
 }
